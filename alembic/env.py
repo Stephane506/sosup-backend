@@ -1,6 +1,6 @@
 from logging.config import fileConfig
-import os  # 🔄 AJOUTÉ : Pour lire l'URL de Neon via l'environnement
-from sqlalchemy import create_engine, pool  # 🔄 AJOUTÉ : create_engine pour injecter l'URL dynamique
+import os
+from sqlalchemy import create_engine, engine_from_config, pool  
 import models
 
 from alembic import context
