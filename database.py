@@ -12,13 +12,13 @@ from slowapi.util import get_remote_address
 limiter = Limiter(key_func=get_remote_address)
 
 # Votre configuration initiale (ne change pas)
-DATABASE_URI = os.getenv(
+DATABASE_URL = os.getenv(
     "DATABASE_URL", 
     "postgresql://postgres:stephane%402001@localhost:5432/sosup_preprod"
 )
 
 # DEFINITION DE ENGINE
-engine = create_engine(DATABASE_URI)
+engine = create_engine(DATABASE_URL)
 
 # DEFINITION DE LA SESSION
 SessionLocal = sessionmaker(
