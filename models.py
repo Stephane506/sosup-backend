@@ -10,7 +10,6 @@ class Etudiant(Base):
     date_naissance = Column(Date, nullable=False)
     nom = Column(String(100), nullable=False)
     prenom = Column(String(100), nullable=False)
-    email = Column(String(255), nullable=False)
     serie_bac = Column(String(10), nullable=False)
     filiere_affectee = Column(String(255), nullable=False)
     etablissement_nom = Column(String(255), nullable=False)
