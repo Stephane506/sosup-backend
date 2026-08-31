@@ -1,0 +1,15 @@
+# Environnement virtuel local
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Variables d'environnement et secrets locaux
+.env
+
+# Base de données locale / Fichiers temporaires
+*.db
+.pytest_cache/
+.vscode/
+.idea/
