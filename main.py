@@ -1,8 +1,11 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
-from dotenv import load_file, find_dotenv
-load_file(find_dotenv())
+
+# 🔐 CORRECTION : Utilisation de la méthode standard load_dotenv
+from dotenv import load_dotenv
+load_dotenv()  # Cherche et charge automatiquement votre .env en local
+
 from routes import Etudiants
 
 # Importation des gestionnaires d'erreurs de slowapi
