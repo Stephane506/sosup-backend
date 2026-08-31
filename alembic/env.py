@@ -30,8 +30,9 @@ def run_migrations_online() -> None:
     if database_url:
         connectable = create_engine(database_url, poolclass=pool.NullPool)
     else:
+        # 🔄 RECTIFICATION DE L'ATTRIBUT ICI
         connectable = engine_from_config(
-            config.get_section(config.config_section, {}),
+            config.get_section(config.config_ini_section, {}),
             prefix="sqlalchemy.",
             poolclass=pool.NullPool,
         )
@@ -42,6 +43,7 @@ def run_migrations_online() -> None:
         )
         with context.begin_transaction():
             context.run_migrations()
+
 
 
 if context.is_offline_mode():

@@ -33,6 +33,7 @@ origins = [
     "http://localhost:3000",
     "http://127.0.0.1:3000",
     "http://192.168.3.104:3000"
+    "https://sosup-frontend-iqys.vercel.app"
 ]
 
 app.add_middleware(
